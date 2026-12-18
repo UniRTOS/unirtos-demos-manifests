@@ -1,0 +1,190 @@
+{
+"unirtos_helloworld_demos": {
+"platforms": ["eigen", "wifi"],
+"description": "Hello world demo"
+},
+"unirtos-adc-demos": {
+"platforms": ["eigen"],
+"description": "ADC demo"
+},
+"unirtos-aliyun-demos": {
+"platforms": ["eigen"],
+"description": "Aliyun IoT demo"
+},
+"unirtos-at-demos": {
+"platforms": ["eigen"],
+"description": "AT command demo"
+},
+"unirtos-audio-demos": {
+"platforms": ["eigen"],
+"description": "Audio demo"
+},
+"unirtos-builtin-flash-demos": {
+"platforms": ["eigen"],
+"description": "Built-in flash demo"
+},
+"unirtos-camera-demos": {
+"platforms": ["eigen"],
+"description": "Camera demo"
+},
+"unirtos-dmhttp-demos": {
+"platforms": ["eigen"],
+"description": "Device management HTTP demo"
+},
+"unirtos-dump-flash-upload-demos": {
+"platforms": ["eigen"],
+"description": "Dump flash upload demo"
+},
+"unirtos-file-demos": {
+"platforms": ["eigen"],
+"description": "File system demo"
+},
+"unirtos-fota-demos": {
+"platforms": ["eigen"],
+"description": "FOTA upgrade demo"
+},
+"unirtos-gpio-demos": {
+"platforms": ["eigen"],
+"description": "GPIO demo"
+},
+"unirtos-iic-demos": {
+"platforms": ["eigen"],
+"description": "I2C demo"
+},
+"unirtos-jammed-detect-demos": {
+"platforms": ["eigen"],
+"description": "Jamming detection demo"
+},
+"unirtos-lbs-demos": {
+"platforms": ["eigen"],
+"description": "LBS positioning demo"
+},
+"unirtos-lcd-demos": {
+"platforms": ["eigen"],
+"description": "LCD demo"
+},
+"unirtos-lpm-demos": {
+"platforms": ["eigen"],
+"description": "Low power mode demo"
+},
+"unirtos-lvgl-demos": {
+"platforms": ["eigen"],
+"description": "LVGL graphics demo"
+},
+"unirtos-maker-examples": {
+"platforms": ["eigen"],
+"description": "Maker examples"
+},
+"unirtos-mqtt-demos": {
+"platforms": ["eigen"],
+"description": "MQTT demo"
+},
+"unirtos-network-demos": {
+"platforms": ["eigen"],
+"description": "Network demo"
+},
+"unirtos-ntp-demos": {
+"platforms": ["eigen"],
+"description": "NTP time sync demo"
+},
+"unirtos-ping-demos": {
+"platforms": ["eigen"],
+"description": "Ping demo"
+},
+"unirtos-pwm-demos": {
+"platforms": ["eigen"],
+"description": "PWM demo"
+},
+"unirtos-pwrkey-demos": {
+"platforms": ["eigen"],
+"description": "Power key demo"
+},
+"unirtos-quecpython-demos": {
+"platforms": ["eigen"],
+"description": "QuecPython demo"
+},
+"unirtos-quecthing-demo": {
+"platforms": ["eigen"],
+"description": "QuecThing cloud platform demo"
+},
+"unirtos-quecz-sensor-kit-demos": {
+"platforms": ["eigen"],
+"description": "QuecZ sensor kit demo"
+},
+"unirtos-qurl-http-demos": {
+"platforms": ["eigen"],
+"description": "QURL HTTP demo"
+},
+"unirtos-qvsim-demos": {
+"platforms": ["eigen"],
+"description": "QVSIM virtual SIM demo"
+},
+"unirtos-rtc-demos": {
+"platforms": ["eigen"],
+"description": "RTC demo"
+},
+"unirtos-secboot-demos": {
+"platforms": ["eigen"],
+"description": "Secure boot demo"
+},
+"unirtos-sim-demos": {
+"platforms": ["eigen"],
+"description": "SIM card demo"
+},
+"unirtos-sms-demos": {
+"platforms": ["eigen"],
+"description": "SMS demo"
+},
+"unirtos-spi-demos": {
+"platforms": ["eigen"],
+"description": "SPI demo"
+},
+"unirtos-tts-demos": {
+"platforms": ["eigen"],
+"description": "TTS demo"
+},
+"unirtos-uart-demos": {
+"platforms": ["eigen"],
+"description": "UART demo"
+},
+"unirtos-usb-demos": {
+"platforms": ["eigen"],
+"description": "USB demo"
+},
+"unirtos-usbnet-demos": {
+"platforms": ["eigen"],
+"description": "USB network demo"
+},
+"unirtos-vfs-demos": {
+"platforms": ["eigen"],
+"description": "VFS demo"
+},
+"unirtos-virt-at-demos": {
+"platforms": ["eigen"],
+"description": "Virtual AT demo"
+},
+"unirtos-voice-call-demos": {
+"platforms": ["eigen"],
+"description": "Voice call demo"
+},
+"unirtos-voip-demos": {
+"platforms": ["eigen"],
+"description": "VoIP demo"
+},
+"unirtos-vtls-demos": {
+"platforms": ["eigen"],
+"description": "VTLS demo"
+},
+"unirtos-websocket-demos": {
+"platforms": ["eigen"],
+"description": "WebSocket demo"
+},
+"unirtos-wifiscan-demos": {
+"platforms": ["eigen"],
+"description": "WiFi scan demo"
+},
+"unirtos-xlat-demos": {
+"platforms": ["eigen"],
+"description": "XLAT (464XLAT) demo"
+}
+}
