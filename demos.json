@@ -4,11 +4,11 @@
 "description": "Hello world demo"
 },
 "unirtos-adc-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "ADC demo"
 },
 "unirtos-aliyun-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "Aliyun IoT demo"
 },
 "unirtos-at-demos": {
@@ -36,7 +36,7 @@
 "description": "Dump flash upload demo"
 },
 "unirtos-file-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "File system demo"
 },
 "unirtos-fota-demos": {
@@ -44,11 +44,11 @@
 "description": "FOTA upgrade demo"
 },
 "unirtos-gpio-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "GPIO demo"
 },
 "unirtos-iic-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "I2C demo"
 },
 "unirtos-jammed-detect-demos": {
@@ -64,7 +64,7 @@
 "description": "LCD demo"
 },
 "unirtos-lpm-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "Low power mode demo"
 },
 "unirtos-lvgl-demos": {
@@ -76,7 +76,7 @@
 "description": "Maker examples"
 },
 "unirtos-mqtt-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "MQTT demo"
 },
 "unirtos-network-demos": {
@@ -84,19 +84,19 @@
 "description": "Network demo"
 },
 "unirtos-ntp-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "NTP time sync demo"
 },
 "unirtos-ping-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "Ping demo"
 },
 "unirtos-pwm-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "PWM demo"
 },
 "unirtos-pwrkey-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "Power key demo"
 },
 "unirtos-quecpython-demos": {
@@ -120,7 +120,7 @@
 "description": "QVSIM virtual SIM demo"
 },
 "unirtos-rtc-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "RTC demo"
 },
 "unirtos-secboot-demos": {
@@ -144,7 +144,7 @@
 "description": "TTS demo"
 },
 "unirtos-uart-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "UART demo"
 },
 "unirtos-usb-demos": {
@@ -156,7 +156,7 @@
 "description": "USB network demo"
 },
 "unirtos-vfs-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "VFS demo"
 },
 "unirtos-virt-at-demos": {
@@ -172,11 +172,11 @@
 "description": "VoIP demo"
 },
 "unirtos-vtls-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "VTLS demo"
 },
 "unirtos-websocket-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "WebSocket demo"
 },
 "unirtos-wifiscan-demos": {
