@@ -2,5 +2,5 @@
 <manifest>
   <remote name="origin" fetch="https://github.com/unirtos/" />
   <!-- Demo source repository -->
-  <project name="unirtos-network-demos" path="." remote="origin" revision="v1.0.1" />
+  <project name="unirtos-spi-demos" path="." remote="origin" revision="v1.0.1" />
 </manifest>
