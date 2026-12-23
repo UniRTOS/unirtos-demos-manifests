@@ -112,7 +112,7 @@
 "description": "QuecZ sensor kit demo"
 },
 "unirtos-qurl-http-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "QURL HTTP demo"
 },
 "unirtos-qvsim-demos": {
@@ -180,7 +180,7 @@
 "description": "WebSocket demo"
 },
 "unirtos-wifiscan-demos": {
-"platforms": ["eigen"],
+"platforms": ["eigen", "wifi"],
 "description": "WiFi scan demo"
 },
 "unirtos-xlat-demos": {
